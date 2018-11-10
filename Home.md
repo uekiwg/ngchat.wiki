@@ -2,8 +2,8 @@
 
 [ホスティングURL(Firebase)](https://ngchat-fc121.firebaseapp.com)  
 
-* 2018/09/29 時点の構成  
-![](https://github.com/uekiwg/ngchat/blob/master/doc/ngchat_20180929.jpg)  
+* 2018/11/10 時点の構成  
+![](https://github.com/uekiwg/ngchat/blob/master/doc/ngchat_20181110.jpg)  
 　・ngchat  
 　　Webチャット  
 　・[ngchat-func](https://github.com/uekiwg/ngchat-func/wiki)   
@@ -13,6 +13,9 @@
 　・[ngchat-android](https://github.com/uekiwg/ngchat-android/wiki)
 　　ngchatのAndroid版  
 
+
+* 2018/09/29 時点の構成  
+![](https://github.com/uekiwg/ngchat/blob/master/doc/ngchat_20180929.jpg)  
 
 * 2018/09/25 時点の構成  
 ![](https://github.com/uekiwg/ngchat/blob/master/doc/ngchat_20180925.jpg)
