@@ -3,7 +3,16 @@
 [ホスティングURL(Firebase)](https://ngchat-fc121.firebaseapp.com)  
 
 * 2018/09/29 時点の構成  
-![](https://github.com/uekiwg/ngchat/blob/master/doc/ngchat_20180929.jpg)
+![](https://github.com/uekiwg/ngchat/blob/master/doc/ngchat_20180929.jpg)  
+　・ngchat  
+　　Firebase Hosting上で、Webチャットを構築(Angular6で実装)  
+　・[ngchat-func](https://github.com/uekiwg/ngchat-func/wiki)   
+　　Firebase Functions上で、ngchatと連携するWebAPIを構築(Javascriptで実装)  
+　・[ngchat-func-client](https://github.com/uekiwg/ngchat-func-client/wiki)  
+　　ngchat-funcを介して、音声情報をngchatへ連携するコンソールアプリ(pythonで実装)  
+　・[ngchat-android](https://github.com/uekiwg/ngchat-android/wiki)
+　　ngchatのAndroid版  
+
 
 * 2018/09/25 時点の構成  
 ![](https://github.com/uekiwg/ngchat/blob/master/doc/ngchat_20180925.jpg)
