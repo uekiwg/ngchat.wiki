@@ -5,9 +5,9 @@
 * 2018/09/29 時点の構成  
 ![](https://github.com/uekiwg/ngchat/blob/master/doc/ngchat_20180929.jpg)  
 　・ngchat  
-　　Firebase Hosting上で、Webチャット  
+　　Webチャット  
 　・[ngchat-func](https://github.com/uekiwg/ngchat-func/wiki)   
-　　Firebase Functions上で、ngchatと連携するWebAPI  
+　　ngchatと連携するWebAPI  
 　・[ngchat-func-client](https://github.com/uekiwg/ngchat-func-client/wiki)  
 　　音声情報をngchatへ連携するコンソールアプリ  
 　・[ngchat-android](https://github.com/uekiwg/ngchat-android/wiki)
