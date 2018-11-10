@@ -9,7 +9,7 @@
 　・[ngchat-func](https://github.com/uekiwg/ngchat-func/wiki)   
 　　Firebase Functions上で、ngchatと連携するWebAPI  
 　・[ngchat-func-client](https://github.com/uekiwg/ngchat-func-client/wiki)  
-　　ngchat-funcを介して、音声情報をngchatへ連携するコンソールアプリ  
+　　音声情報をngchatへ連携するコンソールアプリ  
 　・[ngchat-android](https://github.com/uekiwg/ngchat-android/wiki)
 　　ngchatのAndroid版  
 
