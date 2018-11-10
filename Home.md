@@ -10,7 +10,7 @@
 　　ngchatと連携するWebAPI  
 　・[ngchat-func-client](https://github.com/uekiwg/ngchat-func-client/wiki)  
 　　音声情報をngchatへ連携するコンソールアプリ  
-　・[ngchat-android](https://github.com/uekiwg/ngchat-android/wiki)
+　・[ngchat-android](https://github.com/uekiwg/ngchat-android/wiki)  
 　　ngchatのAndroid版  
 
 
