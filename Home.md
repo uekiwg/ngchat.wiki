@@ -1,6 +1,6 @@
 # Angular+Firebaseでチャットアプリ
 
-[ホスティングURL(Firebase)](https://ngchat-fc121.firebaseapp.com)  
+Firebaseの無料枠を利用して簡単なチャットアプリを構築します。[ホスティングURL(Firebase)](https://ngchat-fc121.firebaseapp.com)  
 
 * 2018/11/10 時点の構成  
 ![](https://github.com/uekiwg/ngchat/blob/master/doc/ngchat_20181110.jpg)  
