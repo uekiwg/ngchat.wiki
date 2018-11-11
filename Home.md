@@ -2,7 +2,7 @@
 
 Firebaseの無料枠を利用して簡単なチャットアプリを構築します。[URL](https://ngchat-fc121.firebaseapp.com)  
 
-* アプリケーションのの構成(2018/11/10 時点)  
+* アプリケーションの構成(2018/11/10 時点)  
 ![](https://github.com/uekiwg/ngchat/blob/master/doc/ngchat_20181110.jpg)  
 <table><tr>
 <td><a href="https://ngchat-fc121.firebaseapp.com">ngchat</a></td>
